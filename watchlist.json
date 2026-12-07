@@ -1,67 +1,185 @@
 {
-  "asOf": "2026-11-17",
+  "asOf": "2026-12-07",
   "stocks": [
     {
       "rank": 1,
-      "ticker": "SLGL",
-      "symbol": "NASDAQ:SLGL",
-      "name": "Sol-Gel Technologies",
-      "catalyst": "Phase 3 SGT-610 in Gorlin syndrome",
-      "catalystDate": "Late November 2026",
-      "catalystSource": "https://ir.sol-gel.com/node/9531",
-      "marketCap": 180460000,
-      "quoteDate": "2026-11-13",
-      "cash": 45700000,
-      "source": "https://ir.sol-gel.com/node/9531"
+      "ticker": "MLYS",
+      "symbol": "NASDAQ:MLYS",
+      "name": "Mineralys",
+      "catalyst": "Lorundrostat hypertension NDA action",
+      "catalystDate": "2026-12-22",
+      "catalystSource": "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
     },
     {
       "rank": 2,
-      "ticker": "EPRX",
-      "symbol": "NASDAQ:EPRX",
-      "name": "Eupraxia Pharmaceuticals",
-      "catalyst": "Phase 2b EP-104GI interim in EoE",
-      "catalystDate": "December 2026",
-      "catalystSource": "https://investors.eupraxiapharma.com/news-releases/news-release-details/eupraxia-pharmaceuticals-reports-third-quarter-2026-financial",
-      "marketCap": 538750000,
-      "quoteDate": "2026-11-13",
-      "source": "https://investors.eupraxiapharma.com/news-releases/news-release-details/eupraxia-pharmaceuticals-reports-third-quarter-2026-financial"
+      "ticker": "COGT",
+      "symbol": "NASDAQ:COGT",
+      "name": "Cogent Biosciences",
+      "catalyst": "Bezuclastinib NonAdvanced systemic mastocytosis NDA action",
+      "catalystDate": "2026-12-30",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm"
     },
     {
       "rank": 3,
-      "ticker": "XENE",
-      "symbol": "NASDAQ:XENE",
-      "name": "Xenon Pharmaceuticals",
-      "catalyst": "Phase 3 azetukalner in MDD",
-      "catalystDate": "December 2026",
-      "catalystSource": "https://investor.xenon-pharma.com/news-releases/news-release-details/xenon-reports-q3-2026-financial-results-and-provides-business",
-      "marketCap": 3980000000,
-      "quoteDate": "2026-11-13",
-      "cash": 1200000000,
-      "source": "https://investor.xenon-pharma.com/news-releases/news-release-details/xenon-reports-q3-2026-financial-results-and-provides-business"
+      "ticker": "OLMA",
+      "symbol": "NASDAQ:OLMA",
+      "name": "Olema Oncology, Inc.",
+      "catalyst": "OPERA-01 Phase 3 palazestrant PFS topline",
+      "catalystDate": "Q1 2027",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001750284/000119312526454403/0001193125-26-454403.txt"
     },
     {
       "rank": 4,
-      "ticker": "KOD",
-      "symbol": "NASDAQ:KOD",
-      "name": "Kodiak Sciences",
-      "catalyst": "Phase 3 KSI-101 pivotal analysis 1",
-      "catalystDate": "December 2026",
-      "catalystSource": "https://ir.kodiak.com/static-files/96c37eac-f2f1-45a4-be57-4e64c52f6845",
-      "marketCap": 7260000000,
-      "quoteDate": "2026-11-13",
-      "source": "https://ir.kodiak.com/static-files/96c37eac-f2f1-45a4-be57-4e64c52f6845"
+      "ticker": "IMNM",
+      "symbol": "NASDAQ:IMNM",
+      "name": "Immunome Inc.",
+      "catalyst": "Varegacestat desmoid-tumor NDA action",
+      "catalystDate": "2027-04-28",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001472012/000119312526453556/0001193125-26-453556.txt"
     },
     {
       "rank": 5,
-      "ticker": "RZLT",
-      "symbol": "NASDAQ:RZLT",
-      "name": "Rezolute",
-      "catalyst": "Phase 3 upLIFT FULL data, preliminary endpoint already met",
-      "catalystDate": "Mid-December 2026",
-      "catalystSource": "https://ir.rezolutebio.com/news/detail/389/rezolute-announces-positive-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism",
-      "marketCap": 353500000,
-      "quoteDate": "2026-11-13",
-      "source": "https://ir.rezolutebio.com/news/detail/389/rezolute-announces-positive-results-from-the-phase-3-uplift-study-in-tumor-hyperinsulinism"
+      "ticker": "APMD",
+      "symbol": "NASDAQ:APMD",
+      "name": "Apnimed",
+      "catalyst": "AD109/Oxnimbi obstructive sleep apnea NDA action",
+      "catalystDate": "2027-02-28",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526462185/0001193125-26-462185.txt"
+    },
+    {
+      "rank": 6,
+      "ticker": "PHVS",
+      "symbol": "NASDAQ:PHVS",
+      "name": "Pharvaris N.V.",
+      "catalyst": "Deucrictibant IR on-demand HAE NDA action; separate CREAATE Part 1 Phase 3 data",
+      "catalystDate": "2027-04-23; Q1 2027",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001830487/000119312526456847/0001193125-26-456847.txt"
+    },
+    {
+      "rank": 7,
+      "ticker": "AGIO",
+      "symbol": "NASDAQ:AGIO",
+      "name": "Agios",
+      "catalyst": "Mitapivat sickle-cell disease sNDA action",
+      "catalystDate": "2027-02-01",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001439222/000143922226000131/0001439222-26-000131.txt"
+    },
+    {
+      "rank": 8,
+      "ticker": "NAMS",
+      "symbol": "NASDAQ:NAMS",
+      "name": "NewAmsterdam Pharma",
+      "catalyst": "PREVAIL Phase 3 cardiovascular outcomes interim result; RUBENS Phase 3 LDL data",
+      "catalystDate": "Q1 2027; around year-end 2026",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
+    },
+    {
+      "rank": 9,
+      "ticker": "MLTX",
+      "symbol": "NASDAQ:MLTX",
+      "name": "MoonLake Immunotherapeutics",
+      "catalyst": "IZAR-2 Phase 3 sonelokimab psoriatic arthritis Week-16 efficacy",
+      "catalystDate": "Q1 2027",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/0001821586-26-000015.txt"
+    },
+    {
+      "rank": 10,
+      "ticker": "DYN",
+      "symbol": "NASDAQ:DYN",
+      "name": "Dyne Therapeutics",
+      "catalyst": "Z-rostudirsen exon-51 DMD BLA action; ACHIEVE REC DM1 data",
+      "catalystDate": "2027-01-21; Q1 2027",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000012/0001818794-26-000012.txt"
+    },
+    {
+      "rank": 11,
+      "ticker": "CGEM",
+      "symbol": "NASDAQ:CGEM",
+      "name": "Cullinan",
+      "catalyst": "Zipalertinib EGFR exon-20 NSCLC NDA action",
+      "catalystDate": "2027-02-27",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001789972/000119312526454417/0001193125-26-454417.txt"
+    },
+    {
+      "rank": 12,
+      "ticker": "NTLA",
+      "symbol": "NASDAQ:NTLA",
+      "name": "Intellia",
+      "catalyst": "Lonvo-z hereditary angioedema BLA action",
+      "catalystDate": "2027-03-10",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm"
+    },
+    {
+      "rank": 13,
+      "ticker": "CORT",
+      "symbol": "NASDAQ:CORT",
+      "name": "Corcept",
+      "catalyst": "Relacorilant Cushing syndrome resubmitted NDA action",
+      "catalystDate": "2026-12-17",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001088856/000162828026069501/0001628280-26-069501.txt"
+    },
+    {
+      "rank": 14,
+      "ticker": "EXEL",
+      "symbol": "NASDAQ:EXEL",
+      "name": "EXELIXIS, INC.",
+      "catalyst": "Zanzalintinib plus atezolizumab CRC NDA action; STELLAR-304 Phase 3 data",
+      "catalystDate": "2027-03-03; Q1 2027",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0000939767/000093976726000114/0000939767-26-000114.txt"
+    },
+    {
+      "rank": 15,
+      "ticker": "VNDA",
+      "symbol": "NASDAQ:VNDA",
+      "name": "Vanda",
+      "catalyst": "Quimilza/imsidolimab generalized pustular psoriasis BLA action",
+      "catalystDate": "2026-12-12",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+    },
+    {
+      "rank": 16,
+      "ticker": "PVLA",
+      "symbol": "NASDAQ:PVLA",
+      "name": "Palvella",
+      "catalyst": "QTORIN rapamycin microcystic lymphatic-malformation NDA action",
+      "catalystDate": "2027-02-28",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001583648/000119312526448638/0001193125-26-448638.txt"
+    },
+    {
+      "rank": 17,
+      "ticker": "AXSM",
+      "symbol": "NASDAQ:AXSM",
+      "name": "Axsome",
+      "catalyst": "AXS-12 narcolepsy NDA action",
+      "catalystDate": "2027-05-01",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526442628/axsm-ex99_1.htm"
+    },
+    {
+      "rank": 18,
+      "ticker": "ZBIO",
+      "symbol": "NASDAQ:ZBIO",
+      "name": "Zenas BioPharma, Inc.",
+      "catalyst": "Obexelimab IgG4-related disease BLA action",
+      "catalystDate": "2027-05-27",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926132606/0001104659-26-132606.txt"
+    },
+    {
+      "rank": 19,
+      "ticker": "DNTH",
+      "symbol": "NASDAQ:DNTH",
+      "name": "Dianthus Therapeutics, Inc. /DE/",
+      "catalyst": "MoMeNtum Phase 2 claseprubart MMN topline",
+      "catalystDate": "December 2026",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000039/0001690585-26-000039.txt"
+    },
+    {
+      "rank": 20,
+      "ticker": "BMRN",
+      "symbol": "NASDAQ:BMRN",
+      "name": "BIOMARIN PHARMACEUTICAL INC",
+      "catalyst": "VOXZOGO hypochondroplasia sNDA action; separate achondroplasia full-approval review",
+      "catalystDate": "2027-05-30; 2027-02-28",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001048477/000104847726000021/0001048477-26-000021.txt"
     }
   ]
 }
