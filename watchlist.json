@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07",
+  "asOf": "2026-12-14",
   "stocks": [
     {
       "rank": 1,
@@ -12,15 +12,6 @@
     },
     {
       "rank": 2,
-      "ticker": "COGT",
-      "symbol": "NASDAQ:COGT",
-      "name": "Cogent Biosciences",
-      "catalyst": "Bezuclastinib NonAdvanced systemic mastocytosis NDA action",
-      "catalystDate": "2026-12-30",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-ex99_1.htm"
-    },
-    {
-      "rank": 3,
       "ticker": "OLMA",
       "symbol": "NASDAQ:OLMA",
       "name": "Olema Oncology, Inc.",
@@ -29,7 +20,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001750284/000119312526454403/0001193125-26-454403.txt"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "ticker": "IMNM",
       "symbol": "NASDAQ:IMNM",
       "name": "Immunome Inc.",
@@ -38,16 +29,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001472012/000119312526453556/0001193125-26-453556.txt"
     },
     {
-      "rank": 5,
-      "ticker": "APMD",
-      "symbol": "NASDAQ:APMD",
-      "name": "Apnimed",
-      "catalyst": "AD109/Oxnimbi obstructive sleep apnea NDA action",
-      "catalystDate": "2027-02-28",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526462185/0001193125-26-462185.txt"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "ticker": "PHVS",
       "symbol": "NASDAQ:PHVS",
       "name": "Pharvaris N.V.",
@@ -56,7 +38,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001830487/000119312526456847/0001193125-26-456847.txt"
     },
     {
-      "rank": 7,
+      "rank": 5,
       "ticker": "AGIO",
       "symbol": "NASDAQ:AGIO",
       "name": "Agios",
@@ -65,7 +47,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001439222/000143922226000131/0001439222-26-000131.txt"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "ticker": "NAMS",
       "symbol": "NASDAQ:NAMS",
       "name": "NewAmsterdam Pharma",
@@ -74,7 +56,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "ticker": "MLTX",
       "symbol": "NASDAQ:MLTX",
       "name": "MoonLake Immunotherapeutics",
@@ -83,25 +65,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/0001821586-26-000015.txt"
     },
     {
-      "rank": 10,
-      "ticker": "DYN",
-      "symbol": "NASDAQ:DYN",
-      "name": "Dyne Therapeutics",
-      "catalyst": "Z-rostudirsen exon-51 DMD BLA action; ACHIEVE REC DM1 data",
-      "catalystDate": "2027-01-21; Q1 2027",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000012/0001818794-26-000012.txt"
-    },
-    {
-      "rank": 11,
-      "ticker": "CGEM",
-      "symbol": "NASDAQ:CGEM",
-      "name": "Cullinan",
-      "catalyst": "Zipalertinib EGFR exon-20 NSCLC NDA action",
-      "catalystDate": "2027-02-27",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001789972/000119312526454417/0001193125-26-454417.txt"
-    },
-    {
-      "rank": 12,
+      "rank": 8,
       "ticker": "NTLA",
       "symbol": "NASDAQ:NTLA",
       "name": "Intellia",
@@ -110,16 +74,34 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm"
     },
     {
-      "rank": 13,
-      "ticker": "CORT",
-      "symbol": "NASDAQ:CORT",
-      "name": "Corcept",
-      "catalyst": "Relacorilant Cushing syndrome resubmitted NDA action",
-      "catalystDate": "2026-12-17",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001088856/000162828026069501/0001628280-26-069501.txt"
+      "rank": 9,
+      "ticker": "DYN",
+      "symbol": "NASDAQ:DYN",
+      "name": "Dyne Therapeutics",
+      "catalyst": "Z-rostudirsen exon-51 DMD BLA action; ACHIEVE REC DM1 data",
+      "catalystDate": "2027-01-21; Q1 2027",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000012/0001818794-26-000012.txt"
     },
     {
-      "rank": 14,
+      "rank": 10,
+      "ticker": "CGEM",
+      "symbol": "NASDAQ:CGEM",
+      "name": "Cullinan",
+      "catalyst": "Zipalertinib EGFR exon-20 NSCLC NDA action",
+      "catalystDate": "2027-02-27",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001789972/000119312526454417/0001193125-26-454417.txt"
+    },
+    {
+      "rank": 11,
+      "ticker": "APMD",
+      "symbol": "NASDAQ:APMD",
+      "name": "Apnimed",
+      "catalyst": "AD109/Oxnimbi obstructive sleep apnea NDA action",
+      "catalystDate": "2027-02-28",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526462185/0001193125-26-462185.txt"
+    },
+    {
+      "rank": 12,
       "ticker": "EXEL",
       "symbol": "NASDAQ:EXEL",
       "name": "EXELIXIS, INC.",
@@ -128,16 +110,16 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0000939767/000093976726000114/0000939767-26-000114.txt"
     },
     {
-      "rank": 15,
-      "ticker": "VNDA",
-      "symbol": "NASDAQ:VNDA",
-      "name": "Vanda",
-      "catalyst": "Quimilza/imsidolimab generalized pustular psoriasis BLA action",
-      "catalystDate": "2026-12-12",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026067886/vnda8-k10282026exhibit991.htm"
+      "rank": 13,
+      "ticker": "CORT",
+      "symbol": "NASDAQ:CORT",
+      "name": "Corcept",
+      "catalyst": "Relacorilant Cushing syndrome resubmitted NDA action",
+      "catalystDate": "2027-03-17",
+      "catalystSource": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug"
     },
     {
-      "rank": 16,
+      "rank": 14,
       "ticker": "PVLA",
       "symbol": "NASDAQ:PVLA",
       "name": "Palvella",
@@ -146,7 +128,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001583648/000119312526448638/0001193125-26-448638.txt"
     },
     {
-      "rank": 17,
+      "rank": 15,
       "ticker": "AXSM",
       "symbol": "NASDAQ:AXSM",
       "name": "Axsome",
@@ -155,7 +137,7 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/1579428/000119312526442628/axsm-ex99_1.htm"
     },
     {
-      "rank": 18,
+      "rank": 16,
       "ticker": "ZBIO",
       "symbol": "NASDAQ:ZBIO",
       "name": "Zenas BioPharma, Inc.",
@@ -164,22 +146,31 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926132606/0001104659-26-132606.txt"
     },
     {
-      "rank": 19,
-      "ticker": "DNTH",
-      "symbol": "NASDAQ:DNTH",
-      "name": "Dianthus Therapeutics, Inc. /DE/",
-      "catalyst": "MoMeNtum Phase 2 claseprubart MMN topline",
-      "catalystDate": "December 2026",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000039/0001690585-26-000039.txt"
-    },
-    {
-      "rank": 20,
+      "rank": 17,
       "ticker": "BMRN",
       "symbol": "NASDAQ:BMRN",
       "name": "BIOMARIN PHARMACEUTICAL INC",
       "catalyst": "VOXZOGO hypochondroplasia sNDA action; separate achondroplasia full-approval review",
       "catalystDate": "2027-05-30; 2027-02-28",
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001048477/000104847726000021/0001048477-26-000021.txt"
+    },
+    {
+      "rank": 18,
+      "ticker": "XENE",
+      "symbol": "NASDAQ:XENE",
+      "name": "Xenon Pharmaceuticals",
+      "catalyst": "X-NOVA2 Phase 3 azetukalner MDD efficacy",
+      "catalystDate": "December 2026",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526453701/0001193125-26-453701.txt"
+    },
+    {
+      "rank": 19,
+      "ticker": "MIRM",
+      "symbol": "NASDAQ:MIRM",
+      "name": "Mirum Pharmaceuticals, Inc.",
+      "catalyst": "VANTAGE Phase 2b volixibat PBC-pruritus topline",
+      "catalystDate": "Q1 2027",
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000061/0001759425-26-000061.txt"
     }
   ]
 }
