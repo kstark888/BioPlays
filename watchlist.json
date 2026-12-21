@@ -1,35 +1,26 @@
 {
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-21",
   "stocks": [
     {
       "rank": 1,
-      "ticker": "MLYS",
-      "symbol": "NASDAQ:MLYS",
-      "name": "Mineralys",
-      "catalyst": "Lorundrostat hypertension NDA action",
-      "catalystDate": "2026-12-22",
-      "catalystSource": "https://ir.mineralystx.com/news-events/press-releases/detail/127/mineralys-therapeutics-reports-third-quarter-2026-financial"
-    },
-    {
-      "rank": 2,
       "ticker": "OLMA",
       "symbol": "NASDAQ:OLMA",
       "name": "Olema Oncology, Inc.",
       "catalyst": "OPERA-01 Phase 3 palazestrant PFS topline",
       "catalystDate": "Q1 2027",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001750284/000119312526454403/0001193125-26-454403.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001750284/000119312526454421/olma-20260930.htm"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "ticker": "IMNM",
       "symbol": "NASDAQ:IMNM",
       "name": "Immunome Inc.",
       "catalyst": "Varegacestat desmoid-tumor NDA action",
       "catalystDate": "2027-04-28",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001472012/000119312526453556/0001193125-26-453556.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001472012/000119312526453597/imnm-20260930.htm"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "ticker": "PHVS",
       "symbol": "NASDAQ:PHVS",
       "name": "Pharvaris N.V.",
@@ -38,34 +29,34 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001830487/000119312526456847/0001193125-26-456847.txt"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "ticker": "AGIO",
       "symbol": "NASDAQ:AGIO",
       "name": "Agios",
       "catalyst": "Mitapivat sickle-cell disease sNDA action",
       "catalystDate": "2027-02-01",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001439222/000143922226000131/0001439222-26-000131.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001439222/000143922226000131/agio-20260930.htm"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "ticker": "NAMS",
       "symbol": "NASDAQ:NAMS",
       "name": "NewAmsterdam Pharma",
-      "catalyst": "PREVAIL Phase 3 cardiovascular outcomes interim result; RUBENS Phase 3 LDL data",
-      "catalystDate": "Q1 2027; around year-end 2026",
+      "catalyst": "RUBENS Phase 3 LDL-C topline; PREVAIL Phase 3 interim DSMB recommendation",
+      "catalystDate": "Around year-end 2026; Q1 2027",
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/1936258/000119312526446219/nams-ex99_1.htm"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "ticker": "MLTX",
       "symbol": "NASDAQ:MLTX",
       "name": "MoonLake Immunotherapeutics",
       "catalyst": "IZAR-2 Phase 3 sonelokimab psoriatic arthritis Week-16 efficacy",
       "catalystDate": "Q1 2027",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/0001821586-26-000015.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001821586/000182158626000015/mnlk-20260930.htm"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "ticker": "NTLA",
       "symbol": "NASDAQ:NTLA",
       "name": "Intellia",
@@ -74,22 +65,31 @@
       "catalystSource": "https://www.sec.gov/Archives/edgar/data/1652130/000119312526448673/ntla-ex99_1.htm"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "ticker": "DYN",
       "symbol": "NASDAQ:DYN",
       "name": "Dyne Therapeutics",
       "catalyst": "Z-rostudirsen exon-51 DMD BLA action; ACHIEVE REC DM1 data",
       "catalystDate": "2027-01-21; Q1 2027",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000012/0001818794-26-000012.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001818794/000181879426000012/dyn-20260930.htm"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "ticker": "CGEM",
       "symbol": "NASDAQ:CGEM",
       "name": "Cullinan",
       "catalyst": "Zipalertinib EGFR exon-20 NSCLC NDA action",
       "catalystDate": "2027-02-27",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001789972/000119312526454417/0001193125-26-454417.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001789972/000119312526454417/cgem-20260930.htm"
+    },
+    {
+      "rank": 10,
+      "ticker": "VIR",
+      "symbol": "NASDAQ:VIR",
+      "name": "Vir Biotechnology, Inc.",
+      "catalyst": "ECLIPSE 2 Phase 3 and ECLIPSE 3 Phase 2b HDV topline",
+      "catalystDate": "Q1 2027",
+      "catalystSource": "https://investors.vir.bio/news/news-details/2026/Vir-Biotechnology-Announces-Primary-Endpoint-Met-in-Pivotal-Phase-3-ECLIPSE-1-Trial-for-Elebsiran-and-Tobevibart-in-Chronic-Hepatitis-Delta/default.aspx"
     },
     {
       "rank": 11,
@@ -98,7 +98,7 @@
       "name": "Apnimed",
       "catalyst": "AD109/Oxnimbi obstructive sleep apnea NDA action",
       "catalystDate": "2027-02-28",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526462185/0001193125-26-462185.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001745648/000119312526462185/apmd-20260930.htm"
     },
     {
       "rank": 12,
@@ -107,7 +107,7 @@
       "name": "EXELIXIS, INC.",
       "catalyst": "Zanzalintinib plus atezolizumab CRC NDA action; STELLAR-304 Phase 3 data",
       "catalystDate": "2027-03-03; Q1 2027",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0000939767/000093976726000114/0000939767-26-000114.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0000939767/000093976726000116/exel-20261002.htm"
     },
     {
       "rank": 13,
@@ -116,7 +116,7 @@
       "name": "Corcept",
       "catalyst": "Relacorilant Cushing syndrome resubmitted NDA action",
       "catalystDate": "2027-03-17",
-      "catalystSource": "https://ir.corcept.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug"
+      "catalystSource": "https://corcept.gcs-web.com/news-releases/news-release-details/corcept-receives-extension-fda-review-period-its-new-drug/"
     },
     {
       "rank": 14,
@@ -125,7 +125,7 @@
       "name": "Palvella",
       "catalyst": "QTORIN rapamycin microcystic lymphatic-malformation NDA action",
       "catalystDate": "2027-02-28",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001583648/000119312526448638/0001193125-26-448638.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001583648/000119312526448638/pvla-20260930.htm"
     },
     {
       "rank": 15,
@@ -143,7 +143,7 @@
       "name": "Zenas BioPharma, Inc.",
       "catalyst": "Obexelimab IgG4-related disease BLA action",
       "catalystDate": "2027-05-27",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926132606/0001104659-26-132606.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001953926/000110465926123040/zbio-20260930x10q.htm"
     },
     {
       "rank": 17,
@@ -152,25 +152,16 @@
       "name": "BIOMARIN PHARMACEUTICAL INC",
       "catalyst": "VOXZOGO hypochondroplasia sNDA action; separate achondroplasia full-approval review",
       "catalystDate": "2027-05-30; 2027-02-28",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001048477/000104847726000021/0001048477-26-000021.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001048477/000104847726000023/bmrn-20260930.htm"
     },
     {
       "rank": 18,
-      "ticker": "XENE",
-      "symbol": "NASDAQ:XENE",
-      "name": "Xenon Pharmaceuticals",
-      "catalyst": "X-NOVA2 Phase 3 azetukalner MDD efficacy",
-      "catalystDate": "December 2026",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001582313/000119312526453701/0001193125-26-453701.txt"
-    },
-    {
-      "rank": 19,
       "ticker": "MIRM",
       "symbol": "NASDAQ:MIRM",
       "name": "Mirum Pharmaceuticals, Inc.",
       "catalyst": "VANTAGE Phase 2b volixibat PBC-pruritus topline",
       "catalystDate": "Q1 2027",
-      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000061/0001759425-26-000061.txt"
+      "catalystSource": "https://www.sec.gov/Archives/edgar/data/0001759425/000175942526000062/mirm-20260930.htm"
     }
   ]
 }
